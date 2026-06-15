@@ -1,0 +1,40 @@
+# dependencies
+node_modules/
+frontend/node_modules/
+
+# build output
+out/
+frontend/out/
+.next/
+frontend/.next/
+
+# secrets
+.env
+.env.local
+*.key
+
+# python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# build / deploy artifacts
+artifacts/
+
+# diagnostics / scratch (not part of the product)
+deployment.json
+txdump.json
+ethrc.json
+diag.txt
+readout.txt
+recpt.txt
+write_out.txt
+deploy_out.txt
+poll_*.txt
+rc*.txt
+studio_*.txt
+
+# os
+.DS_Store
+Thumbs.db
